@@ -28,8 +28,9 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
-import { Home, PawPrint, Calendar, ShoppingCart, Dog, Stethoscope, Award, Phone, LogOut, Settings } from 'lucide-react';
+import { Home, PawPrint, Calendar, ShoppingCart, Dog, Stethoscope, Award, Phone, LogOut, Settings, Search } from 'lucide-react';
 import Link from 'next/link';
+import { Input } from '@/components/ui/input';
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard', icon: Home },
@@ -92,7 +93,18 @@ export default function AppLayout({ children }: { children: ReactNode }) {
             <div className="md:hidden">
               <SidebarTrigger />
             </div>
-            <div className="flex-1" />
+            <div className="flex-1">
+              <form>
+                <div className="relative">
+                  <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
+                  <Input
+                    type="search"
+                    placeholder="Search for anything..."
+                    className="w-full appearance-none bg-background pl-8 shadow-none md:w-2/3 lg:w-1/3"
+                  />
+                </div>
+              </form>
+            </div>
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" size="icon" className="rounded-full">
