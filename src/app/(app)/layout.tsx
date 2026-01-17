@@ -28,9 +28,8 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
-import { Home, PawPrint, Calendar, ShoppingCart, Dog, Stethoscope, Award, Phone, LogOut, Settings, Search, PlusCircle, Bell } from 'lucide-react';
+import { Home, PawPrint, Calendar, ShoppingCart, Dog, Stethoscope, Award, Phone, LogOut, Settings, PlusCircle, Bell } from 'lucide-react';
 import Link from 'next/link';
-import { Input } from '@/components/ui/input';
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard', icon: Home },
